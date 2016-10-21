@@ -1,0 +1,58 @@
+'''getStatus()''' method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash and peer_count.
+
+
+No input.
+
+
+Output: 
+
+{| cellspacing="0" cellpadding="5" border="1"
+! Argument
+! Description
+! Format
+! Example
+|-
+| blockCount
+| Node's known number of blocks
+| align="center" | uint32
+| align="center" |  123456
+|-
+| knownBlockCount
+| Maximum known number of blocks of all seeds that are connected to the node
+| align="center" | uint32
+| align="center" | 123123
+|-
+| lastBlockHash
+| Hash of the last known block
+| align="center" | string
+| align="center" | 8a6f1cb7ed7a9db4751d7b283a0482baff20567173dbfae136c9bceb188e51c4
+|- 
+| peerCount
+| Connected peers number
+| align="center" | uint32
+| align="center" | 5
+|}
+
+
+Input example:
+
+ {  
+   'params':{  
+   },
+   'jsonrpc':'2.0',
+   'id':'test',
+   'method':'getStatus'
+ }
+
+Output example:
+
+ {  
+   'jsonrpc':'2.0',
+   'id':'test',
+   'result':{  
+      'peerCount':2,
+      'blockCount':1,
+      'lastBlockHash':'8a6f1cb7ed7a9db4751d7b283a0482baff20567173dbfae136c9bceb188e51c4',
+      'knownBlockCount':0
+   }
+ }

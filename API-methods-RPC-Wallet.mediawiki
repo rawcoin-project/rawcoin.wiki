@@ -25,54 +25,54 @@ Where:
 | [[RPC Wallet : Get Spend Keys | getSpendKeys]]
 | getSpendKeys() method returns address spend keys.
 |-
-| [[Get_status_-_Bytecoin_RPC_Wallet_API | getStatus]]
+| [[RPC Wallet : Get Status | getStatus]]
 | getStatus() method returns information about the current RPC Wallet state: block_count, known_block_count, last_block_hash and peer_count. 
 |-
-| [[Get_addresses-_Bytecoin_RPC_Wallet_API | getAddresses]]
+| [[RPC Wallet : Get Addresses | getAddresses]]
 | getAddresses() method returns an array of your RPC Wallet's addresses.
 |-
-| [[Create_address_-_Bytecoin_RPC_Wallet_API | createAddress]]
+| [[RPC Wallet : Create Address | createAddress]]
 | createAddress() method creates an address. 
 |-
-| [[Delete_address_-_Bytecoin_RPC_Wallet_API | deleteAddress]]
+| [[RPC Wallet : Delete Address | deleteAddress]]
 | deleteAddress() method deletes a specified address. 
 |-
-| [[Get_balance_-_Bytecoin_RPC_Wallet_API | getBalance]]
+| [[RPC Wallet : Get Balance | getBalance]]
 | getBalance() method returns a balance for a specified address. If address is not specified, returns a cumulative balance of all RPC Wallet's addresses. 
 |-
-| [[Get_block_hashes_-_Bytecoin_RPC_Wallet_API | getBlockHashes]]
+| [[RPC Wallet : Get Block Hashes | getBlockHashes]]
 | getBlockHashes() method returns an array of block hashes for a specified block range. 
 |-
-| [[Get_transaction_hashes_-_Bytecoin_RPC_Wallet_API | getTransactionHashes]]
+| [[RPC Wallet : Get Transaction Hashes | getTransactionHashes]]
 | getTransactionHashes() method returns an array of block and transaction hashes. 
 |-
-| [[Get_transactions_-_Bytecoin_RPC_Wallet_API | getTransactions]]
+| [[RPC Wallet : Get Transactions | getTransactions]]
 | getTransactions() method returns information about the transactions in specified block range or for specified addresses.
 |-
-| [[Get_unconfirmed_transaction_hashes_-_Bytecoin_RPC_Wallet_API | getUnconfirmedTransactionHashes]]
+| [[RPC Wallet : Get Unconfirmed Transaction Hashes | getUnconfirmedTransactionHashes]]
 | getUnconfirmedTransactionHashes() method returns information about the current unconfirmed transaction pool or for a specified addresses.
 |-
-| [[Get_transaction_-_Bytecoin_RPC_Wallet_API | getTransaction]]
+| [[RPC Wallet : Get Transaction | getTransaction]]
 | getTransaction() method returns information about the specified transaction.
 |-
-| [[Send_transaction_-_Bytecoin_RPC_Wallet_API | sendTransaction]]
+| [[RPC Wallet : Send Transaction | sendTransaction]]
 | sendTransaction() method creates and sends a transaction.
 |-
-| [[Create_delayed_transaction_-_Bytecoin_RPC_Wallet_API | createDelayedTransaction]]
+| [[RPC Wallet : Create Delayed Transaction | createDelayedTransaction]]
 | createDelayedTransaction() method creates but not sends a transaction.
 |-
-| [[Get_delayed_transaction_hashes_-_Bytecoin_RPC_Wallet_API | getDelayedTransactionHashes]]
+| [[RPC Wallet : Get Delayed Transaction Hashes | getDelayedTransactionHashes]]
 | getDelayedTransactionHashes() method returns hashes of delayed transactions. 
 |-
-| [[Delete_delayed_transaction_-_Bytecoin_RPC_Wallet_API | deleteDelayedTransaction]]
+| [[RPC Wallet : Delete Delayed Transaction | deleteDelayedTransaction]]
 | deleteDelayedTransaction() method deletes a specified delayed transaction. 
 |-
-| [[Send_delayed_transaction_-_Bytecoin_RPC_Wallet_API | sendDelayedTransaction]]
+| [[RPC Wallet : Send Delayed Transaction | sendDelayedTransaction]]
 | sendDelayedTransaction() method sends a specified delayed transaction. 
 |-
-| [[Send_fusion_transaction_-_Bytecoin_RPC_Wallet_API | sendFusionTransaction]]
+| [[RPC Wallet : Send Fusion Transaction | sendFusionTransaction]]
 | sendFusionTransaction() method creates and sends a fusion transaction.
 |-
-| [[Estimate_fusion_-_Bytecoin_RPC_Wallet_API | estimateFusion]]
+| [[RPC Wallet : Estimate Fusion | estimateFusion]]
 | estimateFusion() method allows to estimate a number of outputs that can be optimized with fusion transactions.
 |}

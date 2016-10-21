@@ -16,13 +16,13 @@ Where:
 | [[RPC Wallet : Reset | reset]]
 | reset() method allows you to re-sync your wallet.
 |-
-| [[Save_-_Bytecoin_RPC_Wallet_API | save]]
+| [[RPC Wallet : Save | save]]
 | save() method allows you to save your wallet by request.  
 |-
-| [[Get_view_key_-_Bytecoin_RPC_Wallet_API | getViewKey]]
+| [[RPC Wallet : Get View Key | getViewKey]]
 | getViewKey() method returns address view key.
 |-
-| [[Get_spend_keys_-_Bytecoin_RPC_Wallet_API | getSpendKeys]]
+| [[RPC Wallet : Get Spend Keys | getSpendKeys]]
 | getSpendKeys() method returns address spend keys.
 |-
 | [[Get_status_-_Bytecoin_RPC_Wallet_API | getStatus]]

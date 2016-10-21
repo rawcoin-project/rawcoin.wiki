@@ -1,0 +1,61 @@
+'''getSpendKeys()''' method returns your spend keys.
+
+
+{| cellspacing="0" cellpadding="5" border="1"
+! Argument
+! Mandatory
+! Description
+! Format
+! Example
+|-
+| address
+| Yes
+| Valid and existing in this container address
+| string
+| 22p4wUHAMndSscvtYErtqUaYrcUTvrZ9zhWwxc3JtkBHAnw4FJqenZyaePSApKWwJ5BjCJz1fKJoA6QHn5j6bVHg8A8dyhp
+|}
+
+
+
+Output: 
+
+{| cellspacing="0" cellpadding="5" border="1"
+! Argument
+! Description
+! Format
+! Example
+|-
+| spendSecretKey
+| Private spend key
+| string
+| 4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907
+|-
+| spendPublicKey
+| Public spend key
+| string
+| 4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907
+|}
+
+
+Input Example:
+
+ {  
+   'params':{  
+      'address':'22p4wUHAMndSscvtYErtqUaYrcUTvrZ9zhWwxc3JtkBHAnw4FJqenZyaePSApKWwJ5BjCJz1fKJoA6QHn5j6bVHg8A8dyhp'
+   },
+   'jsonrpc':'2.0',
+   'id':'test',
+   'method':'getSpendKeys'
+ }
+
+
+Return value example:
+
+ {  
+   'jsonrpc':'2.0',
+   'id':'test',
+   'result':{  
+      'spendSecretKey':'4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907'
+      'spendPublicKey':'4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907'
+   }
+ }

@@ -1,0 +1,43 @@
+'''getDelayedTransactionHashes()''' method returns hashes of delayed transactions.
+
+
+No input.
+
+
+Output: 
+
+{| cellspacing="0" cellpadding="5" border="1"
+! Argument
+! Description
+! Format
+! Example
+|-
+| transactionHashes
+| Array of strings, where each string is a transaction hash
+| array
+| See below
+|}
+
+
+Input example:
+
+ {
+ 	"jsonrpc": "2.0", 
+ 	"id": "1", 
+ 	"method": "getDelayedTransactionHashes"
+ }
+
+Output example:
+
+ {  
+   'jsonrpc':'2.0',
+   'id':'test',
+   'result':{  
+            'transactionHashes':[  
+                957dcbf54f327846ea0c7a16b2ae8c24ba3fa8305cc3bbc6424e85e7d358b44b
+                25bb751814dd39bf46c972bd760e7516e34200f5e5dd02fda696671e11201f78
+            ],
+         }
+      ]
+   }
+ }

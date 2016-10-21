@@ -1,0 +1,41 @@
+'''getViewKey()''' method returns your view key.
+
+
+No input.
+
+
+Output: 
+
+{| cellspacing="0" cellpadding="5" border="1"
+! Argument
+! Description
+! Format
+! Example
+|-
+| viewSecretKey
+| Private view key
+| string
+| 4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907
+|}
+
+
+Input Example:
+
+ {  
+   'params':{  
+   },
+   'jsonrpc':'2.0',
+   'id':'test',
+   'method':'getViewKey'
+ }
+
+
+Return value example:
+
+ {  
+   'jsonrpc':'2.0',
+   'id':'test',
+   'result':{  
+      'viewSecretKey':'4a2583e42d010e8aabfed22743789569714196246bf01b5f2fec35af9232d907'
+   }
+ }

@@ -1,0 +1,26 @@
+'''save()''' method allows you to save your wallet by request.
+
+
+No input.
+
+No output in case of success.
+
+
+Input value example:
+
+ {  
+   'params':{  
+   },
+   'jsonrpc':'2.0',
+   'id':'test',
+   'method':'save'
+ }
+
+Output value example:
+
+ {  
+   'jsonrpc':'2.0',
+   'id':'test',
+   'result':{  
+   }
+ }

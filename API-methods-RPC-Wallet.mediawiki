@@ -13,7 +13,7 @@ Where:
 ! Method
 ! Description 
 |-
-| [[Reset_-_Bytecoin_RPC_Wallet_API | reset]]
+| [[RPC Wallet : Reset | reset]]
 | reset() method allows you to re-sync your wallet.
 |-
 | [[Save_-_Bytecoin_RPC_Wallet_API | save]]

@@ -1,0 +1,43 @@
+'''getAddresses()''' method returns an array of your RPC Wallet's addresses.
+
+
+No input.
+
+
+Output: 
+
+{| cellspacing="0" cellpadding="5" border="1"
+! Argument
+! Description
+! Format
+! Example
+|-
+| align="center" | addresses
+| Array of strings, where each strings is an address
+| align="center" | array
+| align="center" | See below
+|}
+
+
+Input example:
+
+ {  
+   'params':{  
+   },
+   'jsonrpc':'2.0',
+   'id':'test',
+   'method':'getAddresses'
+ }
+
+Output example:
+
+ {  
+   'jsonrpc':'2.0',
+   'id':'test',
+   'result':{  
+      'addresses':[  
+         '2785gGLpyMJhw4JFVVd4vMDeRMmvTNda9MMgQNBd8se2a1mNRcKYubnaCk5zubLSefZAAmjDk9Fyejb2hVDRZQ23MB2BgUW',
+         '2785gGLpyMJhw4JFVVd5kFDeRMmvTNda9CClNASd8se2a1mNRcKYubnaCk5zubLSefZAAmjDk9Fyejb2hVDRZQ23MB2BgUW'
+      ]
+   }
+ }

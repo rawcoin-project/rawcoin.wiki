@@ -1,0 +1,74 @@
+'''estimateFusion()''' method counts the number of unspent outputs of the specified addresses and returns how many of those outputs can be optimized.
+
+This method is used to understand if a fusion transaction can be created. If '''fusionReadyCount''' returns a value = 0, then a fusion transaction cannot be created.
+
+Input: 
+
+{| cellspacing="0" cellpadding="5" border="1"
+! Argument
+! Mandatory
+! Description
+! Format
+! Example
+|-
+| align="center" | threshold
+| align="center" | Yes
+| Value that determines which outputs will be optimized. Only the outputs, lesser than the threshold value, will be included into a fusion transaction.
+| align="center" | uint64
+| align="center" | 1000000
+|-
+| align="center" | addresses
+| align="center" | No 
+| Array of strings, where each string is an address to take the funds from.
+| align="center" | array
+| align="center" | See below
+|}
+
+
+Output: 
+
+{| cellspacing="0" cellpadding="5" border="1"
+! Argument
+! Description
+! Format
+! Example
+|-
+| align="center" | totalOutputCount
+| Total number of unspent outputs of the specified addresses.
+| align="center" | uint64
+| align="center" | 1000
+|-
+| align="center" | fusionReadyCount
+| Number of outputs that can be optimized.
+| align="center" | uint64
+| align="center" | 50
+|}
+
+
+Input example:
+
+ {  
+   'params':{  
+      'threshold':1000000,
+      'addresses':[  
+         '27eJo2S9eVo5N2G9zyjkqNBZPR6d2qvVD122vQMGAhcrjZjLu8nsMqk3c4KQ9iMJ4AV4fpBMccmjfJ4cu7uprKLNFX4qWNh',
+         '24JtjYsLdSJKNNDCPGdMco5NbMBLqVWZ5ZiW5vzjXQUrLpMs1MRnfTQ3c4KQ9iMJ4AV4fpBMccmjfJ4cu7uprKLNFXHARwn',
+         '21fYPCpaM3ochSSyLnhDAhgw1yV5WPb5c1BfyX5eidbMGyEPgnbSgJW3c4KQ9iMJ4AV4fpBMccmjfJ4cu7uprKLNFX8VQMv'
+      ]
+   },
+   'jsonrpc':'2.0',
+   'id':'test',
+   'method':'estimateFusion'
+ }
+
+
+Output example:
+
+ {
+   'jsonrpc':'2.0',
+   'id':'test',
+   'result':{  
+      'totalOutputCount':1000,
+      'fusionReadyCount':50
+   }
+ }

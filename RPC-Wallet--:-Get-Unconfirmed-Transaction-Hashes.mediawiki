@@ -1,0 +1,68 @@
+'''getUnconfirmedTransactionHashes()''' method returns information about the current unconfirmed transaction pool or for a specified addresses.
+
+Transaction consists of transfers. Transfer is an amount-address pair. There could be several transfers in a single transaction.
+
+
+Input: 
+
+{| cellspacing="0" cellpadding="5" border="1"
+! Argument
+! Mandatory
+! Description
+! Format
+! Example
+|-
+| align="center" | addresses
+| align="center" | No
+| Array of strings, where each string is a valid address
+| align="center" | array
+| align="center" | See below
+|}
+
+
+'''Note:''' if '''addresses''' parameter is set, getUnconfirmedTransactionHashes() method returns transactions that contain transfer from at least one of specified addresses.
+
+
+Output: 
+
+{| cellspacing="0" cellpadding="5" border="1"
+! Argument
+! Description
+! Format
+! Example
+|-
+| align="center" | transactionHashes
+| Array of strings, where each string is a hash of an unconfirmed transaction
+| align="center" | array
+| align="center" | See below
+|}
+
+
+Input example:
+
+ {  
+   'params':{  
+      'addresses':[  
+         '26hM1rZa9wWFHSUBbdrof3C5BZ37s1XiLcVnK3xMSrn1583SEBQ98MnTHvsVSkNFbFWgjhrhmdNzgJDy3JudNV9BFMs66ao',
+         '27am7ubgS834uVkpMgnqyKicxEJTLNJeL3QtC2zaJuHMbPyBkHcRBnQTHvsVSkNFbFWgjhrhmdNzgJDy3JudNV9BFLppiKL',
+         '21pbz9qMWKq6xvFAYe723V4adjEF4ZXNrcJHZ1JFB2geHVwDFuze8A4THvsVSkNFbFWgjhrhmdNzgJDy3JudNV9BFLL4WH8'
+      ]
+   },
+   'jsonrpc':'2.0',
+   'id':'test',
+   'method':'getUnconfirmedTransactionHashes'
+ }
+
+Output example:
+
+ {  
+   'jsonrpc':'2.0',
+   'id':'test',
+   'result':{  
+      'transactionHashes':[  
+         ...,
+         ...,
+         ...
+      ]
+   }
+ }

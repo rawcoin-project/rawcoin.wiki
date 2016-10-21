@@ -1,0 +1,44 @@
+'''deleteAddress()''' method deletes a specified address. 
+
+
+Input: 
+
+{| cellspacing="0" cellpadding="5" border="1"
+! Argument
+! Mandatory
+! Description
+! Format
+! Example
+|-
+| align="center" | address
+| align="center" | Yes
+| An address to be deleted.
+| align="center" | string
+| 2A8CkYbbEqSSeGPZPmfVvyUMR3PB1RxQ4XTGE2x7cFsUhxe4hwPzJJBd4TQ38Mc3R7hqRXuU13ABxUqLbtcoyvETNt7MqSw
+|}
+
+
+Output: 
+
+In case of success returns an empty JSON object.
+
+
+Input example:
+
+ {  
+   'params':{  
+      'address':'239eXvWMH2d5X8cpDt2ExK51chEG7Ag6JZtvnSRQzBaRbP9Ug3ewFiT7oUzixyP5edBPTKwAWHEpEiLpnGgxPjVxHJ6ZYC5'
+   },
+   'jsonrpc':'2.0',
+   'id':'test',
+   'method':'deleteAddress'
+ }
+
+Output example:
+
+ {  
+   'jsonrpc':'2.0',
+   'id':'test',
+   'result':{  
+   }
+ }

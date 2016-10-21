@@ -1,0 +1,43 @@
+'''deleteDelayedTransaction()''' method deletes a specified delayed transaction.
+
+
+Input: 
+
+{| cellspacing="0" cellpadding="5" border="1"
+! Argument
+! Mandatory
+! Description
+! Format
+! Example
+|-
+| align="center" | transactionHash
+| align="center" | Yes
+| Valid, existing delayed transaction 
+| align="center" | string
+| c671d1005eaaf7c51b1e23eeec1c899e43fa7a332cdc2bcf1e45b908e23d8837
+|}
+
+
+Output: 
+
+In case of success returns an empty JSON object.
+
+
+Input example:
+
+ {  
+   'params':{  
+      'transactionHash':'c671d1005eaaf7c51b1e23eeec1c899e43fa7a332cdc2bcf1e45b908e23d8837'
+   },
+   'jsonrpc':'2.0',
+   'id':'test',
+   'method':'deleteDelayedTransaction'
+ }
+
+Output example:
+
+ {
+ 	"id":"1",
+ 	"jsonrpc":"2.0",
+ 	"result": {}
+ }
